@@ -72,7 +72,7 @@ KQ.screens.arcadePlay = (root, {start}) => {
     const {W} = dims(); const ww = e.offsetWidth;
     let bx = 0, bd = -1;
     for (let i=0;i<10;i++) { const x = 8 + Math.random()*Math.max(1, W-ww-16); const near = words.filter(w=>w.y<0.3).reduce((m,w)=>Math.min(m,Math.abs(w.x-x)), 9999); if (near>bd) { bd=near; bx=x; } }
-    const w = {text, x:bx, y:-0.05, speed: (1/fallSecs(level))*(0.9+Math.random()*0.2), typed:0, el:e, ww};
+    const w = {text, x:bx, y:0, speed: (1/fallSecs(level))*(0.9+Math.random()*0.2), typed:0, el:e, ww};
     words.push(w); place(w);
   }
   function place(w){ const {H,G} = dims(); const hh = w.el.offsetHeight || 40; w.el.style.transform = `translate(${w.x}px, ${w.y*(H-G-hh)}px)`; }

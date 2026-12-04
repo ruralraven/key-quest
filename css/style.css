@@ -269,3 +269,4 @@ h1,h2,h3{margin:0}
 }
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 .race .handwrap{display:none}
+.arcade>.hintline b{color:#ffe14d}
